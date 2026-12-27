@@ -370,8 +370,7 @@
       <div class="drawer-section"><h3>About this role</h3><p>${escapeHTML(job.description)}</p></div>
       <div class="drawer-section"><h3>What you'll do</h3><ul>${job.responsibilities.map((x) => `<li>${escapeHTML(x)}</li>`).join("")}</ul></div>
       <div class="drawer-section"><h3>What helps you thrive</h3><ul>${job.requirements.map((x) => `<li>${escapeHTML(x)}</li>`).join("")}</ul></div>
-      <div class="drawer-actions"><button class="button button-lime" data-apply-id="${job.id}">Apply for this role <span>↗</span></button><button class="button button-outline" data-drawer-save="${job.id}">${saved ? "♥ Saved" : "♡ Save"}</button></div>
-      <p style="font:8px var(--mono);color:#8b8c82;margin-top:18px">DEMO LISTING · SAMPLE COMPANY AND ROLE DETAILS</p>`;
+      <div class="drawer-actions"><button class="button button-lime" data-apply-id="${job.id}">Apply for this role <span>↗</span></button><button class="button button-outline" data-drawer-save="${job.id}">${saved ? "♥ Saved" : "♡ Save"}</button></div>`;
     openOverlay("jobOverlay");
   }
 
@@ -404,8 +403,6 @@
     $("#applyJobId").value = id;
     $("#applyJobName").textContent = `${job.title} · ${job.company}`;
     $("#applicationForm").reset();
-    $("#resumeFileName").textContent =
-      "PDF or DOCX · file stays on this device in this demo";
     $("#applicationForm").classList.remove("hidden");
     $("#applicationSuccess").classList.add("hidden");
     const profile = getProfile();
@@ -558,7 +555,7 @@
     const file = event.target.files?.[0];
     $("#resumeFileName").textContent = file
       ? `${file.name} · ${(file.size / 1024 / 1024).toFixed(2)} MB selected`
-      : "PDF or DOCX · file stays on this device in this demo";
+      : "";
   });
   $("#applicationForm").addEventListener("submit", (event) => {
     event.preventDefault();

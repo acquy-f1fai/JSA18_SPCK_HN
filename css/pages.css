@@ -255,7 +255,7 @@
 }
 
 .page-index,
-.demo-note {
+.data-note {
   font: 8px var(--mono);
   letter-spacing: 0.1em;
   color: var(--page-muted);
@@ -1075,7 +1075,7 @@
   text-underline-offset: 3px;
 }
 
-.auth-demo-note {
+.auth-local-note {
   margin-top: 35px;
   padding-top: 13px;
   border-top: 1px solid var(--page-line);
@@ -1165,7 +1165,7 @@
   margin-top: 22px;
 }
 
-.admin-gate-card .auth-demo-note {
+.admin-gate-card .auth-local-note {
   margin-top: 26px;
 }
 
@@ -1961,7 +1961,7 @@
   .jobs-page-heading {
     display: block;
   }
-  .demo-note {
+  .data-note {
     display: inline-block;
     margin-top: 10px;
   }
@@ -2071,6 +2071,12 @@
   padding-inline: max(40px, calc((100vw - 1280px) / 2));
   border-width: 0 0 1px;
   border-radius: 0;
+  background: rgba(244, 243, 237, 0.82);
+  color: var(--page-ink, #11120f);
+  border-color: rgba(17, 18, 15, 0.1);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  box-shadow: 0 8px 30px rgba(17, 18, 15, 0.06);
 }
 
 .inner-page .site-header.is-scrolled {
@@ -2085,21 +2091,40 @@
   border-width: 1px;
   border-radius: 18px;
   padding-inline: clamp(18px, 3vw, 42px);
+  background: rgba(244, 243, 237, 0.58);
+  border-color: rgba(17, 18, 15, 0.1);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  box-shadow: 0 14px 38px rgba(17, 18, 15, 0.08);
 }
 
 .inner-page .site-header .brand,
 .inner-page .site-header .main-nav a,
 .inner-page .site-header .text-button,
 .inner-page .site-header .mobile-menu-toggle {
-  color: var(--swash-white, #f4f5f0);
+  color: var(--page-ink, #11120f);
 }
 
 .inner-page .site-header .brand-mark span {
   background: var(--swash-green, #70ffb5);
 }
 
+.inner-page .site-header .header-actions .button-dark {
+  background: var(--page-ink, #11120f);
+  color: var(--page-bg, #f4f3ed);
+}
+
+.inner-page .site-header .header-actions .button-dark:hover {
+  background: #32342e;
+}
+
+.inner-page .site-header .main-nav a.active,
+.inner-page .site-header .main-nav a:hover {
+  color: #58791b;
+}
+
 .inner-page .main-nav a.active::after {
-  background: var(--swash-green, #70ffb5);
+  background: #58791b;
 }
 
 @media (max-width: 760px) {
@@ -2145,6 +2170,21 @@
   .site-header .main-nav.open a.active,
   .site-header .main-nav.open a:hover {
     color: var(--swash-green, #70ffb5);
+  }
+
+  .inner-page .site-header .main-nav.open {
+    border-color: rgba(17, 18, 15, 0.1);
+    background: rgba(244, 243, 237, 0.98);
+    box-shadow: 0 18px 42px rgba(17, 18, 15, 0.14);
+  }
+
+  .inner-page .site-header .main-nav.open a {
+    color: var(--page-ink, #11120f);
+  }
+
+  .inner-page .site-header .main-nav.open a.active,
+  .inner-page .site-header .main-nav.open a:hover {
+    color: #58791b;
   }
 }
 

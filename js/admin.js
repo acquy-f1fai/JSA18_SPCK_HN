@@ -1,4 +1,4 @@
-/* Bang dieu khien quan tri demo. */
+/* Bang dieu khien quan tri. */
 (function () {
   const $ = function (selector) { return document.querySelector(selector); };
   const adminName = "admin";

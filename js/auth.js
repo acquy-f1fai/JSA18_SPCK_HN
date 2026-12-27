@@ -1,4 +1,4 @@
-/* Dang nhap va dang ky tai khoan demo. */
+/* Dang nhap va dang ky tai khoan. */
 (function () {
   const adminName = "admin";
   const adminPassword = "12345@";
