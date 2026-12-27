@@ -84,6 +84,33 @@ a {
   white-space: nowrap;
   overflow: hidden;
 }
+.announcement-window {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+.announcement-track {
+  display: flex;
+  width: max-content;
+  animation: announcement-scroll 46s linear infinite;
+}
+.announcement-group {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding-right: 17px;
+}
+.announcement-bar:hover .announcement-track {
+  animation-play-state: paused;
+}
+.announcement-bar .status-dot {
+  flex: 0 0 auto;
+}
+@keyframes announcement-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
 .status-dot {
   width: 6px;
   height: 6px;
@@ -141,6 +168,13 @@ a {
 }
 .brand-mark span:nth-child(3) {
   height: 17px;
+}
+.brand-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 58px;
+  height: 32px;
+  object-fit: contain;
 }
 .main-nav {
   display: flex;
@@ -2096,6 +2130,10 @@ a {
   .brand {
     font-size: 16px;
   }
+  .brand-logo {
+    width: 50px;
+    height: 28px;
+  }
   .header-actions {
     gap: 12px;
   }
@@ -3103,6 +3141,7 @@ a {
   .swash-word,
   .swash-orbit,
   .swash-marquee-track,
+  .announcement-track,
   .swash-live-dot {
     animation: none !important;
   }

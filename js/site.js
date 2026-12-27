@@ -17,6 +17,16 @@
     });
   }
 
+  const siteHeader = document.querySelector(".site-header");
+  if (siteHeader) {
+    const updateHeader = function () {
+      siteHeader.classList.toggle("is-scrolled", window.scrollY > 24);
+    };
+
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+  }
+
   document.querySelectorAll("[data-year]").forEach(function (item) {
     item.textContent = new Date().getFullYear();
   });
