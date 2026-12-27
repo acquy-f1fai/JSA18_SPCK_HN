@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#11120f">
+  <title>Tìm việc làm — WORKNEST</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="inner-page">
+  <div class="announcement-bar"><span class="status-dot"></span><span>CƠ HỘI NGHỀ NGHIỆP ĐƯỢC CẬP NHẬT</span><span class="announcement-sep">✳</span><span>KHÁM PHÁ ĐIỀU PHÙ HỢP VỚI BẠN</span></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>WORKNEST<span class="brand-period">.</span></span></a><button class="mobile-menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Trang chủ</a><a class="active" href="jobs.html">Tìm việc</a><a href="index.html#fields">Ngành nghề</a><a href="index.html#how">Cách hoạt động</a></nav><div class="header-actions"><a class="text-button" href="login.html">Đăng nhập</a><a class="button button-dark button-small" href="register.html">Tạo tài khoản <span>↗</span></a></div></header>
+
+  <main>
+    <section class="page-hero section-shell"><div class="page-hero-top"><span class="eyebrow">WORKNEST / CƠ HỘI NGHỀ NGHIỆP</span><span class="page-index">02 — EXPLORE</span></div><h1>Tìm công việc<br><span>đúng hướng đi.</span></h1><p>Khám phá những vị trí được chọn lọc theo lĩnh vực, hình thức làm việc và địa điểm.</p><div class="page-hero-orbit">WN<span>✳</span></div></section>
+
+    <section class="jobs-page section-shell">
+      <div class="jobs-page-heading"><div><span class="eyebrow">DANH SÁCH CƠ HỘI</span><h2>Vị trí đang mở</h2></div><span class="demo-note">DỮ LIỆU MINH HỌA / DEMO</span></div>
+      <div class="jobs-search-bar"><label class="search-box"><span>⌕</span><input id="jobKeyword" type="search" placeholder="Tìm theo tên vị trí, kỹ năng hoặc công ty..."></label><button class="button button-dark" id="searchJobsButton" type="button">Tìm kiếm <span>↗</span></button></div>
+      <div class="jobs-page-layout">
+        <aside class="filter-panel"><div class="filter-panel-heading"><strong>Bộ lọc</strong><button id="clearJobFilters" type="button">Đặt lại ↺</button></div>
+          <label class="filter-field"><span>ĐỊA ĐIỂM</span><select id="jobLocation"><option value="">Tất cả địa điểm</option><option>TP. Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Từ xa</option></select></label>
+          <label class="filter-field"><span>HÌNH THỨC LÀM VIỆC</span><select id="jobMode"><option value="">Tất cả hình thức</option><option>Từ xa</option><option>Kết hợp</option><option>Tại văn phòng</option></select></label>
+          <label class="filter-field"><span>LOẠI CÔNG VIỆC</span><select id="jobType"><option value="">Tất cả loại việc</option><option>Toàn thời gian</option><option>Bán thời gian</option><option>Thực tập</option><option>Hợp đồng</option></select></label>
+          <label class="filter-field"><span>LĨNH VỰC</span><select id="jobCategory"><option value="">Tất cả lĩnh vực</option><option>Công nghệ</option><option>Thiết kế</option><option>Marketing</option><option>Kinh doanh</option></select></label>
+          <div class="filter-tip"><span>✳</span><p>Gợi ý: kết hợp từ khóa và bộ lọc để tìm đúng vị trí bạn đang quan tâm.</p></div>
+        </aside>
+        <div class="jobs-results"><div class="jobs-results-top"><span id="jobResultCount">Đang tải việc làm...</span><label class="sort-control"><span>SẮP XẾP</span><select id="jobSort"><option value="featured">Nổi bật</option><option value="newest">Mới nhất</option><option value="salary">Mức lương cao</option></select></label></div><div class="jobs-card-list" id="jobsCardList" aria-live="polite"></div><div class="empty-state hidden" id="jobsEmpty"><span class="empty-icon">⌕</span><h3>Chưa tìm thấy kết quả.</h3><p>Hãy thử thay đổi từ khóa hoặc nới lỏng bộ lọc tìm kiếm.</p><button class="button button-dark" id="resetJobsButton" type="button">Xóa bộ lọc</button></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><span></span><span></span><span></span></span><span>WORKNEST<span class="brand-period">.</span></span></a><span class="footer-tagline">KẾT NỐI NHÂN TÀI VỚI CƠ HỘI.</span><div class="footer-links"><a href="index.html">Trang chủ</a><a href="login.html">Đăng nhập</a><a href="admin.html">Quản trị</a></div><div class="footer-bottom"><span>© <span data-year>2026</span> WORKNEST. BẢN DEMO.</span><span>MADE FOR WHAT'S NEXT <b>✳</b></span></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js"></script><script src="js/site.js"></script><script src="js/jobs.js"></script>
+</body>
+</html>
